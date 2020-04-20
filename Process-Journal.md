@@ -1,0 +1,16 @@
+# Process Journal
+## 4/20/2020 An Introduction to the Map Concept
+Going into the design process, I want to clarify my thoughts and decisions for this map. 
+
+This map can be split into 4 main areas: the beginning, the central hold, zombie-land, and and main holding cells. 
+### The Beginning:
+This area is the entrance to the penitentiary, and serves as the introductory area. It is mostly filled with Grunts and Rottweilers. 
+### The Central Hold:
+This map is the primary focal point of the map. The player will return here multiple times, with more enemies spawning in each time. It contains three large cell doors, locked behind three metal bolts. Each time the player presses one of the key buttons, a bolt will slide out of place, setting the stage for the final boss fight once every bolts has been triggered. 
+### Zombie-Land: 
+This area of the map (containing a courtyard and dining hall) is filled with Zombies, Grunts, and Knights. The player only receives the Grenade Launcher at the end of the level, meaning they will have to focus on avoiding the zombies until they are prepared to finish them off. 
+### The Main Holding Cells:
+This area is octagonal in shape, with main short hallways and side rooms. The key button is in the northern end. In the center of this area is a large octagonal room, the floor of which is made of octagonal pillars that will rise up, releasing monsters trapped inside. As the player kills monsters, more will continue to spawn in, and the terrain will grow more difficult to navigate. 
+
+## 4/20/2020 Top-Down Map
+<img src="https://user-images.githubusercontent.com/36770934/79791148-d4c09280-831a-11ea-9b86-297fe1d62c74.png" width="800">
