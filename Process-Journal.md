@@ -19,3 +19,7 @@ This area is octagonal in shape, with main short hallways and side rooms. The ke
 While I'm really excited about the Main Holding Cells room (O on the map), and the waves of enemies the player will face, I found than when greyboxing the map, the areas around were extremely bland. Additionally, due to allowing the player to either go to the key first or to the Main Holding Cells first, I found it much harder to plan the encounters on the route. So, here's a quick update of the map layout, featuring newly shaped rooms and a singular path (with some side rooms). 
 
 <img src="https://user-images.githubusercontent.com/36770934/80739231-181dbc80-8ae4-11ea-8e32-1633bc612c1c.png" width="400">
+
+## 4/30/2020 Greybox with Triggers
+For this update, I've completed the majority of the greyboxing of Penitentiary, though there are some bugs to work out involving doors and triggers. Right here is a link, that will take you to a walkthrough of the level as it currently is!
+https://youtu.be/f5b2mWgzhz4
