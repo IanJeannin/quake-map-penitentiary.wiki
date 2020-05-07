@@ -23,3 +23,14 @@ While I'm really excited about the Main Holding Cells room (O on the map), and t
 ## 4/30/2020 Greybox with Triggers
 For this update, I've completed the majority of the greyboxing of Penitentiary, though there are some bugs to work out involving doors and triggers. Right here is a link, that will take you to a walkthrough of the level as it currently is!
 https://youtu.be/f5b2mWgzhz4
+
+## 5/7/2020 Greybox Update
+First, a quick glance at the in-engine top-down map!
+
+<img src="https://user-images.githubusercontent.com/36770934/81325134-ef5a7180-9065-11ea-8b55-1d9fc0ff3dbb.png" width="400">
+
+Next, let's talk about the most difficult to design room in this map. You can probably tell from the map above, or if you've read through the previous updates, the Main Holding Cells is a room where the floor is made up of octagonal pillars, with monsters inside. When the player presses a button, the pillars will start to rise up, adding more and more enemies into the room. This gave me quite a few issues, and I restarted the room 3 times. (Then I discovered the "Don't Link" property of doors, which solved every issue I had in just two minutes. 
+
+One design challenge of the room was making a ramping difficulty, while still limiting enemies. I didn't want to use Grunts, Enforcers, or Dogs, because they are meant to be the guards of the prison, and so it wouldn't make sense for them to be in a cell. I originally planned to use Zombies as the cannon fodder, but then I ran into an issue with the split paths. If the player takes the right path leading to this room first, they wouldn't have the grenade launcher yet, leading this room unable to be completed. Instead, I killed two birds with one stone, solving another issue with a lack of ammo and health by replacing a number of the planned enemies with consumables, and upgrading the others into Death Knights. 
+
+This had an added bonus. Due to the Death Knights ranged attack have such a large area of effect, it has a tendency to cause infighting. With so many monsters attacking at one time, it lightens the burden of the player, and really makes them feel like they're in a jailbreak!
