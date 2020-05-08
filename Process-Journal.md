@@ -34,3 +34,7 @@ Next, let's talk about the most difficult to design room in this map. You can pr
 One design challenge of the room was making a ramping difficulty, while still limiting enemies. I didn't want to use Grunts, Enforcers, or Dogs, because they are meant to be the guards of the prison, and so it wouldn't make sense for them to be in a cell. I originally planned to use Zombies as the cannon fodder, but then I ran into an issue with the split paths. If the player takes the right path leading to this room first, they wouldn't have the grenade launcher yet, leading this room unable to be completed. Instead, I killed two birds with one stone, solving another issue with a lack of ammo and health by replacing a number of the planned enemies with consumables, and upgrading the others into Death Knights. 
 
 This had an added bonus. Due to the Death Knights ranged attack have such a large area of effect, it has a tendency to cause infighting. With so many monsters attacking at one time, it lightens the burden of the player, and really makes them feel like they're in a jailbreak!
+
+## 5/7/2020 Greybox Walkthrough 
+A quick update linking a video walkthrough of the greybox of Penitentiary, now with enemies!
+https://youtu.be/WXZRC7FZtK8
