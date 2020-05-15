@@ -38,3 +38,6 @@ This had an added bonus. Due to the Death Knights ranged attack have such a larg
 ## 5/7/2020 Greybox Walkthrough 
 A quick update linking a video walkthrough of the greybox of Penitentiary, now with enemies!
 https://youtu.be/WXZRC7FZtK8
+
+## 5/14/2020 Release Walkthrough!
+Penitentiary has now been released! You can check it out in the "Releases" tab, or watch a video walkthrough of the map here: https://youtu.be/VaSv4WJm2VI
